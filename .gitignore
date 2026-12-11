@@ -1,0 +1,16 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+out/
+results/
+logs/
+*.npz
+*.log
+*.tmp
+*.usd.cache/
+_out/
+kit/
+cache/
